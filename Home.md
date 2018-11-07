@@ -1,1 +1,2 @@
 Welcome to the codage-jeu wiki!
+Le progrès de l'équipe est documenté dans différente pages. Un titre est donné pour du contexte et une date est donné pour suivre un ordre chronologic et savoir où nous sommes rendu à quelle moment.
